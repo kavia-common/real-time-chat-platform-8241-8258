@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/tmp/kavia/workspace/code-generation/real-time-chat-platform-8241-8258/chat_frontend"
+}
